@@ -1,0 +1,95 @@
+{
+  "file": "C:\\WINDOWS/System32/WindowsPowerShell/v1.0/powershell.exe",
+  "size": 495616,
+  "machine": "0x8664",
+  "pe32plus": true,
+  "imageBase": "0x140000000",
+  "entry": "0x6890",
+  "sections": [
+    {
+      "name": ".text",
+      "vsize": 69980,
+      "entropy": 5.99,
+      "chars": "0x60000020"
+    },
+    {
+      "name": "fothk",
+      "vsize": 4096,
+      "entropy": 0.02,
+      "chars": "0x60000020"
+    },
+    {
+      "name": ".rdata",
+      "vsize": 35290,
+      "entropy": 4.41,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".data",
+      "vsize": 5376,
+      "entropy": 1.95,
+      "chars": "0xc0000040"
+    },
+    {
+      "name": ".pdata",
+      "vsize": 4584,
+      "entropy": 3.19,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".rsrc",
+      "vsize": 359824,
+      "entropy": 5.3,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".reloc",
+      "vsize": 1108,
+      "entropy": 2.13,
+      "chars": "0x42000040"
+    }
+  ],
+  "sectionCount": 7,
+  "dllCount": 8,
+  "importedFns": 154,
+  "dlls": [
+    "msvcrt.dll",
+    "ATL.DLL",
+    "KERNEL32.dll",
+    "OLEAUT32.dll",
+    "ADVAPI32.dll",
+    "OLE32.dll",
+    "USER32.dll",
+    "mscoree.dll"
+  ],
+  "sensitiveImports": {
+    "debugger": [
+      "IsDebuggerPresent",
+      "OutputDebugStringW"
+    ],
+    "dynamic_resolve": [
+      "GetProcAddress"
+    ]
+  },
+  "findings": [
+    {
+      "kind": "tls_callbacks",
+      "detail": "TLS callback directory present"
+    },
+    {
+      "kind": "sensitive_import",
+      "category": "debugger",
+      "apis": [
+        "IsDebuggerPresent",
+        "OutputDebugStringW"
+      ]
+    },
+    {
+      "kind": "sensitive_import",
+      "category": "dynamic_resolve",
+      "apis": [
+        "GetProcAddress"
+      ]
+    }
+  ]
+}
