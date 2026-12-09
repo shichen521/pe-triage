@@ -1,0 +1,106 @@
+{
+  "file": "C:\\WINDOWS/System32/ntdll.dll",
+  "size": 2575008,
+  "machine": "0x8664",
+  "pe32plus": true,
+  "imageBase": "0x180000000",
+  "entry": "0x0",
+  "sections": [
+    {
+      "name": ".text",
+      "vsize": 1505020,
+      "entropy": 6.46,
+      "chars": "0x60000020"
+    },
+    {
+      "name": "SCPCFG",
+      "vsize": 688,
+      "entropy": 1.17,
+      "chars": "0x60000020"
+    },
+    {
+      "name": "SCPCFGFP",
+      "vsize": 688,
+      "entropy": 0.64,
+      "chars": "0x60000020"
+    },
+    {
+      "name": "SCPCFGNP",
+      "vsize": 688,
+      "entropy": 0.55,
+      "chars": "0x60000020"
+    },
+    {
+      "name": "SCPCFGES",
+      "vsize": 688,
+      "entropy": 1.18,
+      "chars": "0x60000020"
+    },
+    {
+      "name": "RT",
+      "vsize": 444,
+      "entropy": 1.07,
+      "chars": "0x60000020"
+    },
+    {
+      "name": "PAGE",
+      "vsize": 2353,
+      "entropy": 4.38,
+      "chars": "0x60000020"
+    },
+    {
+      "name": "fothk",
+      "vsize": 4096,
+      "entropy": 0.05,
+      "chars": "0x60000020"
+    },
+    {
+      "name": ".rdata",
+      "vsize": 364151,
+      "entropy": 6.22,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".data",
+      "vsize": 36824,
+      "entropy": 1.53,
+      "chars": "0xc0000040"
+    },
+    {
+      "name": ".pdata",
+      "vsize": 68016,
+      "entropy": 6.1,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".00cfg",
+      "vsize": 40,
+      "entropy": 0.06,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".mrdata",
+      "vsize": 13752,
+      "entropy": 0.24,
+      "chars": "0xc0000040"
+    },
+    {
+      "name": ".rsrc",
+      "vsize": 501392,
+      "entropy": 3.34,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".reloc",
+      "vsize": 2116,
+      "entropy": 3.5,
+      "chars": "0x42000040"
+    }
+  ],
+  "sectionCount": 15,
+  "dllCount": 0,
+  "importedFns": 0,
+  "dlls": [],
+  "sensitiveImports": {},
+  "findings": []
+}
