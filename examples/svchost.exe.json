@@ -1,0 +1,118 @@
+{
+  "file": "C:\\WINDOWS/System32/svchost.exe",
+  "size": 88312,
+  "machine": "0x8664",
+  "pe32plus": true,
+  "imageBase": "0x140000000",
+  "entry": "0x4fe0",
+  "sections": [
+    {
+      "name": ".text",
+      "vsize": 27368,
+      "entropy": 5.83,
+      "chars": "0x60000020"
+    },
+    {
+      "name": "fothk",
+      "vsize": 4096,
+      "entropy": 0.02,
+      "chars": "0x60000020"
+    },
+    {
+      "name": ".rdata",
+      "vsize": 17492,
+      "entropy": 4.05,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".data",
+      "vsize": 2464,
+      "entropy": 0.08,
+      "chars": "0xc0000040"
+    },
+    {
+      "name": ".pdata",
+      "vsize": 1752,
+      "entropy": 2.25,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".didat",
+      "vsize": 192,
+      "entropy": 0.19,
+      "chars": "0xc0000040"
+    },
+    {
+      "name": ".rsrc",
+      "vsize": 2080,
+      "entropy": 2.61,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".reloc",
+      "vsize": 256,
+      "entropy": 0.44,
+      "chars": "0x42000040"
+    }
+  ],
+  "sectionCount": 8,
+  "dllCount": 29,
+  "importedFns": 140,
+  "dlls": [
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-private-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll",
+    "api-ms-win-core-profile-l1-1-0.dll",
+    "api-ms-win-core-processthreads-l1-1-0.dll",
+    "api-ms-win-core-sysinfo-l1-1-0.dll",
+    "api-ms-win-core-interlocked-l1-1-0.dll",
+    "api-ms-win-core-rtlsupport-l1-1-0.dll",
+    "api-ms-win-core-debug-l1-1-0.dll",
+    "api-ms-win-core-errorhandling-l1-1-0.dll",
+    "api-ms-win-core-processthreads-l1-1-1.dll",
+    "api-ms-win-core-libraryloader-l1-2-0.dll",
+    "api-ms-win-eventing-provider-l1-1-0.dll",
+    "api-ms-win-core-heap-l1-1-0.dll",
+    "api-ms-win-core-synch-l1-1-0.dll",
+    "api-ms-win-core-string-l1-1-0.dll",
+    "api-ms-win-core-registry-l1-1-0.dll",
+    "api-ms-win-core-processenvironment-l1-1-0.dll",
+    "api-ms-win-core-processthreads-l1-1-2.dll",
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "api-ms-win-core-localization-l1-2-0.dll",
+    "api-ms-win-security-base-l1-1-0.dll",
+    "api-ms-win-core-handle-l1-1-0.dll",
+    "api-ms-win-core-delayload-l1-1-1.dll",
+    "api-ms-win-core-delayload-l1-1-0.dll",
+    "api-ms-win-core-sidebyside-l1-1-0.dll",
+    "api-ms-win-core-threadpool-private-l1-1-0.dll",
+    "ntdll.dll",
+    "api-ms-win-core-heap-l2-1-0.dll"
+  ],
+  "sensitiveImports": {
+    "debugger": [
+      "IsDebuggerPresent",
+      "NtQueryInformationProcess"
+    ],
+    "dynamic_resolve": [
+      "GetProcAddress"
+    ]
+  },
+  "findings": [
+    {
+      "kind": "sensitive_import",
+      "category": "debugger",
+      "apis": [
+        "IsDebuggerPresent",
+        "NtQueryInformationProcess"
+      ]
+    },
+    {
+      "kind": "sensitive_import",
+      "category": "dynamic_resolve",
+      "apis": [
+        "GetProcAddress"
+      ]
+    }
+  ]
+}
