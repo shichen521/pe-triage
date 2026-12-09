@@ -1,0 +1,161 @@
+{
+  "file": "C:\\WINDOWS/System32/notepad.exe",
+  "size": 360448,
+  "machine": "0x8664",
+  "pe32plus": true,
+  "imageBase": "0x140000000",
+  "entry": "0x19c0",
+  "sections": [
+    {
+      "name": ".text",
+      "vsize": 157666,
+      "entropy": 6.24,
+      "chars": "0x60000020"
+    },
+    {
+      "name": "fothk",
+      "vsize": 4096,
+      "entropy": 0.02,
+      "chars": "0x60000020"
+    },
+    {
+      "name": ".rdata",
+      "vsize": 42696,
+      "entropy": 5.58,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".data",
+      "vsize": 10080,
+      "entropy": 1.62,
+      "chars": "0xc0000040"
+    },
+    {
+      "name": ".pdata",
+      "vsize": 4632,
+      "entropy": 3.32,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".didat",
+      "vsize": 248,
+      "entropy": 0.25,
+      "chars": "0xc0000040"
+    },
+    {
+      "name": ".rsrc",
+      "vsize": 123344,
+      "entropy": 6.97,
+      "chars": "0x40000040"
+    },
+    {
+      "name": ".reloc",
+      "vsize": 860,
+      "entropy": 1.62,
+      "chars": "0x42000040"
+    }
+  ],
+  "sectionCount": 8,
+  "dllCount": 50,
+  "importedFns": 310,
+  "dlls": [
+    "GDI32.dll",
+    "USER32.dll",
+    "api-ms-win-crt-string-l1-1-0.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-private-l1-1-0.dll",
+    "api-ms-win-core-libraryloader-l1-2-0.dll",
+    "api-ms-win-core-synch-l1-1-0.dll",
+    "api-ms-win-core-heap-l1-1-0.dll",
+    "api-ms-win-core-errorhandling-l1-1-0.dll",
+    "api-ms-win-core-threadpool-l1-2-0.dll",
+    "api-ms-win-core-processthreads-l1-1-0.dll",
+    "api-ms-win-core-localization-l1-2-0.dll",
+    "api-ms-win-core-debug-l1-1-0.dll",
+    "api-ms-win-core-handle-l1-1-0.dll",
+    "api-ms-win-core-com-l1-1-0.dll",
+    "api-ms-win-core-registry-l1-1-1.dll",
+    "api-ms-win-core-largeinteger-l1-1-0.dll",
+    "api-ms-win-core-shlwapi-legacy-l1-1-0.dll",
+    "api-ms-win-core-winrt-string-l1-1-0.dll",
+    "api-ms-win-core-registry-l1-1-0.dll",
+    "api-ms-win-core-winrt-l1-1-0.dll",
+    "api-ms-win-core-heap-l2-1-0.dll",
+    "api-ms-win-core-file-l1-1-0.dll",
+    "api-ms-win-shcore-obsolete-l1-1-0.dll",
+    "api-ms-win-security-base-l1-1-0.dll",
+    "api-ms-win-core-processenvironment-l1-1-0.dll",
+    "api-ms-win-core-string-l1-1-0.dll",
+    "api-ms-win-core-psapi-l1-1-0.dll",
+    "api-ms-win-core-localization-obsolete-l1-2-0.dll",
+    "api-ms-win-core-sysinfo-l1-1-0.dll",
+    "api-ms-win-core-datetime-l1-1-0.dll",
+    "api-ms-win-shcore-path-l1-1-0.dll",
+    "api-ms-win-core-memory-l1-1-0.dll",
+    "api-ms-win-core-registry-l2-1-0.dll",
+    "api-ms-win-core-heap-obsolete-l1-1-0.dll",
+    "api-ms-win-shcore-scaling-l1-1-1.dll",
+    "api-ms-win-core-string-obsolete-l1-1-0.dll",
+    "api-ms-win-core-windowserrorreporting-l1-1-3.dll",
+    "api-ms-win-eventing-provider-l1-1-0.dll",
+    "api-ms-win-base-util-l1-1-0.dll",
+    "api-ms-win-core-libraryloader-l1-2-1.dll",
+    "api-ms-win-core-rtlsupport-l1-1-0.dll",
+    "api-ms-win-core-processthreads-l1-1-1.dll",
+    "api-ms-win-core-profile-l1-1-0.dll",
+    "api-ms-win-core-interlocked-l1-1-0.dll",
+    "api-ms-win-core-winrt-error-l1-1-0.dll",
+    "api-ms-win-core-winrt-error-l1-1-1.dll",
+    "COMCTL32.dll",
+    "api-ms-win-core-delayload-l1-1-1.dll",
+    "api-ms-win-core-delayload-l1-1-0.dll"
+  ],
+  "sensitiveImports": {
+    "debugger": [
+      "IsDebuggerPresent",
+      "OutputDebugStringW"
+    ],
+    "dynamic_resolve": [
+      "GetProcAddress"
+    ],
+    "execution": [
+      "CreateProcessW"
+    ],
+    "persistence": [
+      "RegSetValueExW",
+      "RegCreateKeyExW"
+    ]
+  },
+  "findings": [
+    {
+      "kind": "sensitive_import",
+      "category": "debugger",
+      "apis": [
+        "IsDebuggerPresent",
+        "OutputDebugStringW"
+      ]
+    },
+    {
+      "kind": "sensitive_import",
+      "category": "dynamic_resolve",
+      "apis": [
+        "GetProcAddress"
+      ]
+    },
+    {
+      "kind": "sensitive_import",
+      "category": "execution",
+      "apis": [
+        "CreateProcessW"
+      ]
+    },
+    {
+      "kind": "sensitive_import",
+      "category": "persistence",
+      "apis": [
+        "RegSetValueExW",
+        "RegCreateKeyExW"
+      ]
+    }
+  ]
+}
